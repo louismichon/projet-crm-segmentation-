@@ -25,7 +25,7 @@ def tab_freq(serie, trier_par_modalite=True):
         "Pourcentage": (100 * freq / freq.sum()).round(2),
     })
     resultat["Fréquence cumulée"] = resultat["Fréquence"].cumsum()
-    resultat["Pct cumulé"] = (100 * freq.cumsum() / freq.sum()).round(2)
+    resultat["Pourcentage cumulé"] = (100 * freq.cumsum() / freq.sum()).round(2)
     return resultat
 
 print("Paramètres chargés")
