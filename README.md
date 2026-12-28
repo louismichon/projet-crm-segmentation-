@@ -61,7 +61,7 @@ Vérifie que les segments restent fiables d'une année à l'autre.
 ### Installer le projet
 
 ```sh
-git clone https://github.com/louismichon/projet-crm-segmentation-.git ; cd projet-crm-segmentation- ; uv sync
+git clone https://github.com/louismichon/projet-crm-segmentation-.git ; cd projet-crm-segmentation- ; uv sync ; code .
 ```
 
 
