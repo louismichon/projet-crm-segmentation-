@@ -83,7 +83,8 @@ Les données proviennent de deux fichiers CSV fournis pour le projet. Le fichier
 │   ├── clients.csv
 │   └── commandes.csv
 ├── programmes/
-│   ├── 00-Parametres.py
+│   ├── 00-1-Parametres.py
+│   ├── 00-2-Fiches.py
 │   ├── 01-Exploration.ipynb
 │   ├── 02-Analyse_descriptive.ipynb
 │   ├── 03-Indicateurs.ipynb
@@ -96,6 +97,7 @@ Les données proviennent de deux fichiers CSV fournis pour le projet. Le fichier
 │   ├── LM_BM_LR_3_Indicateurs.xlsx
 │   ├── LM_BM_LR_4_Segmentation.xlsx
 │   ├── LM_BM_LR_5_Description.xlsx
+│   ├── LM_BM_LR_5_Fiches_segments.pdf
 │   └── LM_BM_LR_6_Backtest.xlsx
 ├── .gitignore
 ├── .python-version
