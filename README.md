@@ -91,12 +91,12 @@ Les données proviennent de deux fichiers CSV fournis pour le projet. Le fichier
 │   ├── 05-Description.ipynb
 │   └── 06-Backtest.ipynb
 ├── resultats/
-│   ├── LM_1_Exploration.xlsx
-│   ├── LM_2_Analyse_descriptive.xlsx
-│   ├── LM_3_Indicateurs.xlsx
-│   ├── LM_4_Segmentation.xlsx
-│   ├── LM_5_Description.xlsx
-│   └── LM_6_Backtest.xlsx
+│   ├── LM_BM_LR_1_Exploration.xlsx
+│   ├── LM_BM_LR_2_Analyse_descriptive.xlsx
+│   ├── LM_BM_LR_3_Indicateurs.xlsx
+│   ├── LM_BM_LR_4_Segmentation.xlsx
+│   ├── LM_BM_LR_5_Description.xlsx
+│   └── LM_BM_LR_6_Backtest.xlsx
 ├── .gitignore
 ├── .python-version
 ├── pyproject.toml
