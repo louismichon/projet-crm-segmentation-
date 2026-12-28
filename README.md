@@ -110,6 +110,6 @@ Les données proviennent de deux fichiers CSV fournis pour le projet. Le fichier
 
 <div align="center">
 
-**Louis MICHON** · **Lyna Roumane**  · **Balal MUHAMMAD**
+**Louis MICHON** · **Lyna ROUMANE**  · **Balal MUHAMMAD**
 
 </div>
