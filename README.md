@@ -82,6 +82,9 @@ Les données proviennent de deux fichiers CSV fournis pour le projet. Le fichier
 ├── donnees/
 │   ├── clients.csv
 │   └── commandes.csv
+├── presentation/
+│   ├── LM_BM_LR_Projet_CRM.pdf
+│   └── LM_BM_LR_Projet_CRM.pptx
 ├── programmes/
 │   ├── 00-1-Parametres.py
 │   ├── 00-2-Fiches.py
