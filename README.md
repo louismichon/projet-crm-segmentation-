@@ -64,6 +64,10 @@ Vérifie que les segments restent fiables d'une année à l'autre.
 git clone https://github.com/louismichon/projet-crm-segmentation-.git ; cd projet-crm-segmentation- ; uv sync ; code .
 ```
 
+### Lancer le projet
+
+Ouvrir le dossier `programmes/`, puis exécuter les notebooks dans l'ordre, de `01-Exploration.ipynb` à `06-Backtest.ipynb`.
+
 
 ## 04 · Fonctionnement du projet
 
@@ -83,8 +87,8 @@ Les données proviennent de deux fichiers CSV fournis pour le projet. Le fichier
 │   ├── clients.csv
 │   └── commandes.csv
 ├── presentation/
-│   ├── LM_BM_LR_Projet_CRM_vf.pdf
-│   └── LM_BM_LR_Projet_CRM_vf.pptx
+│   ├── LM_BM_LR_Projet_Segmentation_CRM_vf.pdf
+│   └── LM_BM_LR_Projet_Segmentation_CRM_vf.pptx
 ├── programmes/
 │   ├── 00-1-Parametres.py
 │   ├── 00-2-Fiches.py

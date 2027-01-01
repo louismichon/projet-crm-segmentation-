@@ -1,7 +1,7 @@
 [project]
 name = "projet-segmentation-crm"
 version = "0.1.0"
-description = "Add your description here"
+description = "Segmentation RFM des clients d'un site e-commerce"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
